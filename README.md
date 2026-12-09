@@ -47,7 +47,7 @@ Je développe mes compétences en administration systèmes et réseaux, virtuali
 
 ## Recherche de stage
 
-Je recherche un stage conventionné en administration systèmes et réseaux dans le cadre de ma formation AIS.
+Je recherche un stage conventionné et non rémunéré en administration systèmes et réseaux dans le cadre de ma formation AIS.
 
 - Période : du 22 février au 3 mai 2027
 - Durée : 10 semaines
